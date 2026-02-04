@@ -1,0 +1,80 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		Directory.Build.props = Directory.Build.props
+		global.json = global.json
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{AC12A6E8-B7C2-48AB-A311-29E45E9C19E6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{06678B5A-FD12-404D-909C-8016FC7F533D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Events", "Events", "{63BCEFE2-D945-4123-97E9-DF7197A39ABF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Evently.Api", "src\API\Evently.Api\Evently.Api.csproj", "{73612C7A-D3EE-42EE-8A2C-79E45F006D7B}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Evently.Modules.Events.Domain", "src\Modules\Events\Evently.Modules.Events.Domain\Evently.Modules.Events.Domain.csproj", "{53225241-0631-4739-89E6-7CA6B07E4C38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Evently.Modules.Events.Application", "src\Modules\Events\Evently.Modules.Events.Application\Evently.Modules.Events.Application.csproj", "{A248FCEF-B1C5-43FA-B566-C9DBC2044A88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Evently.Modules.Events.Infrastructure", "src\Modules\Events\Evently.Modules.Events.Infrastructure\Evently.Modules.Events.Infrastructure.csproj", "{8CDBC555-3681-44E6-A22E-3C5112B45AC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Evently.Modules.Events.Presentation", "src\Modules\Events\Evently.Modules.Events.Presentation\Evently.Modules.Events.Presentation.csproj", "{7909E3F4-69B5-4920-895B-1601F7DEAB6B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73612C7A-D3EE-42EE-8A2C-79E45F006D7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73612C7A-D3EE-42EE-8A2C-79E45F006D7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73612C7A-D3EE-42EE-8A2C-79E45F006D7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73612C7A-D3EE-42EE-8A2C-79E45F006D7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53225241-0631-4739-89E6-7CA6B07E4C38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53225241-0631-4739-89E6-7CA6B07E4C38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53225241-0631-4739-89E6-7CA6B07E4C38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53225241-0631-4739-89E6-7CA6B07E4C38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A248FCEF-B1C5-43FA-B566-C9DBC2044A88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A248FCEF-B1C5-43FA-B566-C9DBC2044A88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A248FCEF-B1C5-43FA-B566-C9DBC2044A88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A248FCEF-B1C5-43FA-B566-C9DBC2044A88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CDBC555-3681-44E6-A22E-3C5112B45AC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CDBC555-3681-44E6-A22E-3C5112B45AC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CDBC555-3681-44E6-A22E-3C5112B45AC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CDBC555-3681-44E6-A22E-3C5112B45AC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7909E3F4-69B5-4920-895B-1601F7DEAB6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7909E3F4-69B5-4920-895B-1601F7DEAB6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7909E3F4-69B5-4920-895B-1601F7DEAB6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7909E3F4-69B5-4920-895B-1601F7DEAB6B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AC12A6E8-B7C2-48AB-A311-29E45E9C19E6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{06678B5A-FD12-404D-909C-8016FC7F533D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{63BCEFE2-D945-4123-97E9-DF7197A39ABF} = {06678B5A-FD12-404D-909C-8016FC7F533D}
+		{73612C7A-D3EE-42EE-8A2C-79E45F006D7B} = {AC12A6E8-B7C2-48AB-A311-29E45E9C19E6}
+		{53225241-0631-4739-89E6-7CA6B07E4C38} = {63BCEFE2-D945-4123-97E9-DF7197A39ABF}
+		{A248FCEF-B1C5-43FA-B566-C9DBC2044A88} = {63BCEFE2-D945-4123-97E9-DF7197A39ABF}
+		{8CDBC555-3681-44E6-A22E-3C5112B45AC2} = {63BCEFE2-D945-4123-97E9-DF7197A39ABF}
+		{7909E3F4-69B5-4920-895B-1601F7DEAB6B} = {63BCEFE2-D945-4123-97E9-DF7197A39ABF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBFBA0D9-6CDA-463F-83F1-DFF7AE5B163E}
+	EndGlobalSection
+EndGlobal
